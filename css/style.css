@@ -462,6 +462,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   padding: 8px 12px; border-left: 2px solid var(--violet); background: rgba(146,116,255,.08);
 }
 .work__notes { margin-top: 6px; padding-left: 1.2em; list-style: disc; color: var(--text-2); }
+.work__more .work__notes { font-size: 0.875rem; }
+.work__more .work__notes a { text-decoration: underline; text-underline-offset: 3px; }
 .work__stack {
   margin-top: 18px; display: flex; flex-wrap: wrap; gap: 6px 16px;
   font-family: var(--f-mono); font-size: 0.75rem; color: var(--text-2);
