@@ -636,10 +636,12 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 @keyframes blink { 50% { opacity: .2; } }
 
 /* 哲学：概念チップ */
-.frame--concepts { position: relative; }
+/* 写真の文字に重ねず下に1行で並べる。入りきらない札は2行目に回って隠れる */
 .concepts {
-  position: absolute; left: 16px; right: 16px; bottom: 16px;
-  display: flex; flex-wrap: wrap; gap: 8px;
+  position: relative; flex: none;
+  display: flex; flex-wrap: wrap; gap: 20px 8px;
+  height: 60px; padding: 14px 16px; overflow: hidden;
+  background: var(--navy); border-top: 1px solid var(--line);
 }
 .concepts span {
   font-size: 0.75rem; font-weight: 700; color: var(--ink);

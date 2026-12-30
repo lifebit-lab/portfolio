@@ -515,43 +515,43 @@
 
         <!-- 09: 哲学ビジネス相談室 -->
         <article class="work work--left reveal" aria-labelledby="w09">
-          <a class="work__visual frame frame--concepts" href="https://business-philosophy-app.vercel.app" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true" data-cursor="OPEN">
+          <a class="work__visual frame" href="https://business-philosophy-app.vercel.app" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true" data-cursor="OPEN">
             <span class="frame__bar">business-philosophy-app.vercel.app</span>
-            <img src="images/philosophy.webp" alt="" width="1200" height="517" loading="lazy" decoding="async">
+            <img src="images/philosophy.webp" alt="" width="1200" height="750" loading="lazy" decoding="async">
             <span class="concepts">
-              <span>無知の知</span><span>弁証法</span><span>認知的不協和</span><span>美意識の経営</span>
+              <span>不知の自覚</span><span>弁証法と止揚</span><span>無知のヴェール</span><span>反対意見の価値</span>
             </span>
           </a>
           <div class="work__body">
             <p class="work__meta"><span class="work__num">09</span><span class="status status--open">OPEN · 随時調整中</span></p>
             <h3 class="work__title" id="w09">哲学ビジネス相談室</h3>
-            <p class="work__lead">AIと哲学でビジネスの悩みを解きほぐす</p>
-            <p class="work__desc">山口周著書「武器になる哲学」の概念を活用し、仕事の悩みをAIと対話しながら整理。25の哲学・人文知の概念ライブラリから関連する概念を自動で選び、その視点を添えて回答します。</p>
-            <ul class="work__stack" role="list"><li>Next.js</li><li>TypeScript</li><li>Gemini API</li><li>概念ライブラリ</li></ul>
+            <p class="work__lead">答えを出す前に、哲学者の問いで考え抜く</p>
+            <p class="work__desc">仕事の悩みを書くと、まず哲学者の視点から短い答えと問いが返り、必要なら深掘りへ。思想どうしをぶつけて、結論・反論・実行計画まで組み立てます。思想家29人・43の概念を収録し、引用はAIに書かせず、登録した出典から表示します。</p>
+            <ul class="work__stack" role="list"><li>Next.js</li><li>TypeScript</li><li>Gemini API</li><li>RAG</li></ul>
             <div class="work__actions">
               <a class="btn btn--primary" href="https://business-philosophy-app.vercel.app" target="_blank" rel="noopener noreferrer" data-cursor="OPEN">哲学ビジネス相談室を開く<span class="btn__arrow" aria-hidden="true">↗</span></a>
             </div>
             <details class="work__more">
               <summary>使い方</summary>
               <ol class="work__steps">
-                <li>「相談を始める」からビジネスの悩みを入力</li>
-                <li>関連する哲学・人文知の概念がAIで自動提案される</li>
-                <li>概念ライブラリから気になる概念を選んで掘り下げる</li>
-                <li>カテゴリ（リーダーシップ・意思決定など）からも探せる</li>
+                <li>「仕事の悩みを相談する」から、状況と迷いを書く</li>
+                <li>短い答えと「あなたへの問い」を読む</li>
+                <li>さらに考えたいときは「深掘りする」（2分ほど）</li>
+                <li>レポートに決定と結果を書き足し、後から振り返る</li>
               </ol>
             </details>
           </div>
           <details class="work__more work__flow">
             <summary>仕組み</summary>
-            <p class="flow__summary">仕事の悩みを書くと、25の概念ライブラリから関連しそうなものを選び、その視点を添えて答えます。</p>
+            <p class="flow__summary">まず短い答えを返し、深掘りでは43の概念から悩みに合うものを探して、対立する考えをぶつけてから書きます。</p>
             <ol class="flow">
               <li class="flow__step"><span class="flow__box"><b>相談者</b><i>利用者</i></span></li>
               <li class="flow__step"><span class="flow__arrow"><i>悩みを書く</i></span><span class="flow__box"><b>相談画面</b><i>Next.js</i></span></li>
-              <li class="flow__step"><span class="flow__arrow"><i>語を照合</i></span><span class="flow__box"><b>概念を選ぶ</b><i>25の概念ライブラリ</i></span></li>
-              <li class="flow__step"><span class="flow__arrow"><i>概念を添える</i></span><span class="flow__box"><b>プロンプトを組む</b><i>/api/chat</i></span></li>
-              <li class="flow__step"><span class="flow__arrow"><i>生成を依頼</i></span><span class="flow__box"><b>文章を生成</b><i>Gemini API</i></span></li>
-              <li class="flow__step"><span class="flow__arrow"><i>根拠を示す</i></span><span class="flow__box"><b>回答を表示</b><i>根拠の概念も明示</i></span></li>
-              <li class="flow__step"><span class="flow__arrow"><i>さらに</i></span><span class="flow__box"><b>概念を掘り下げる</b><i>カテゴリからも探せる</i></span></li>
+              <li class="flow__step"><span class="flow__arrow"><i>まず数秒で</i></span><span class="flow__box"><b>短い答え</b><i>哲学者の視点と問い</i></span></li>
+              <li class="flow__step"><span class="flow__arrow"><i>深掘りする</i></span><span class="flow__box"><b>概念を探す</b><i>意味と語で検索・43の概念</i></span></li>
+              <li class="flow__step"><span class="flow__arrow"><i>対立させる</i></span><span class="flow__box"><b>分析を書く</b><i>Gemini API</i></span></li>
+              <li class="flow__step"><span class="flow__arrow"><i>弱点を直す</i></span><span class="flow__box"><b>検査と査読</b><i>コードの検査＋AIの査読</i></span></li>
+              <li class="flow__step"><span class="flow__arrow"><i>出典を添える</i></span><span class="flow__box"><b>レポート</b><i>ブラウザに保存</i></span></li>
             </ol>
           </details>
         </article>
